@@ -113,4 +113,4 @@ reports/     results.md
 
 ## License
 
-Code licence: to be decided. COCO images keep their own Flickr licences; do not redistribute them.
+Code licence: to be decided. COCO images keep their own Flickr licences. The samples in `docs/` are openly licensed and credited in `docs/CREDITS.md`; the dataset itself is not included.
