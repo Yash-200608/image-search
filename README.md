@@ -6,6 +6,16 @@ Find pictures that look like your picture: CLIP embeddings and a FAISS index beh
 
 This is visual similarity, not identification. People in results look similar as scenes or objects. No face detection or recognition is used.
 
+## See it
+
+Each row is a query picture and its four closest matches, with the cosine score.
+
+![Query pictures and their closest matches](docs/matches.jpg)
+
+![More queries](docs/matches.gif)
+
+The samples are limited to openly licensed pictures without people, so a few closer matches may be skipped. Credits: [`docs/CREDITS.md`](docs/CREDITS.md).
+
 ## Features
 
 - Search by image over COCO val2017 (5,000 images)
@@ -16,8 +26,12 @@ This is visual similarity, not identification. People in results look similar as
 
 ## Pipeline
 
-```
-image -> CLIP ViT-B-32 (laion2b_s34b_b79k) -> unit vector -> FAISS IndexFlatIP -> top-k image ids
+```mermaid
+flowchart LR
+    A[Your image] --> B[CLIP ViT-B-32]
+    B --> C[Unit vector]
+    C --> D[(FAISS index<br/>5,000 vectors)]
+    D --> E[Top-k image ids]
 ```
 
 ## Quickstart
