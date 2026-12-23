@@ -1,0 +1,8 @@
+root: data/coco
+index_dir: data/index
+model: ViT-B-32
+weights: laion2b_s34b_b79k
+batch_size: 64
+ks: [1, 5, 10]
+seed: 13
+max_upload_bytes: 10000000
